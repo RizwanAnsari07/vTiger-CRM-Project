@@ -36,7 +36,7 @@ import generic_utility.WebdriverUtility;
  */
 public class CreateContactTest extends BaseClass {
 	@Test
-	public void runContactTest() throws FileNotFoundException, IOException, ParseException {
+	public void runContactTest(String browser) throws FileNotFoundException, IOException, ParseException {
 
 		ExtentTest test = report.createTest("createContact");
 

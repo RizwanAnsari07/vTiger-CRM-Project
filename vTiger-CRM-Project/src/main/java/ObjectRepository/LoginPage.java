@@ -19,7 +19,6 @@ public class LoginPage {
 	@FindBy(id="submitButton")
 	private WebElement loginbtn;
 	
-	
 	public WebElement getUnfield() {
 		return unfield;
 	}

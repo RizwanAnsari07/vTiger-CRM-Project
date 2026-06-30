@@ -1,37 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <test thread-count="5" parallel="tests" name="Test2(failed)">
-    <classes>
-      <class name="vtiger.oppo.CreateOppTest">
-        <methods>
-          <include name="login"/>
-          <include name="runOppTest"/>
-          <include name="setUp"/>
-          <include name="reportConfig"/>
-          <include name="reportBackup"/>
-          <include name="logout"/>
-          <include name="teardown"/>
-        </methods>
-      </class> <!-- vtiger.oppo.CreateOppTest -->
-    </classes>
-  </test> <!-- Test2(failed) -->
-  <test thread-count="5" parallel="tests" name="Test1(failed)">
-    <classes>
-      <class name="vtiger.leads.CreateLeadsTest">
-        <methods>
-          <include name="login"/>
-          <include name="setUp"/>
-          <include name="reportConfig"/>
-          <include name="reportBackup"/>
-          <include name="logout"/>
-          <include name="runLeadTest"/>
-          <include name="teardown"/>
-        </methods>
-      </class> <!-- vtiger.leads.CreateLeadsTest -->
-    </classes>
-  </test> <!-- Test1(failed) -->
+<suite parallel="tests" name="Failed suite [Suite]">
   <test thread-count="5" parallel="tests" name="Test4(failed)">
+    <parameter name="bro" value="edge"/>
     <classes>
       <class name="vtiger.contact.CreateContactTest">
         <methods>
@@ -46,19 +17,4 @@
       </class> <!-- vtiger.contact.CreateContactTest -->
     </classes>
   </test> <!-- Test4(failed) -->
-  <test thread-count="5" parallel="tests" name="Test3(failed)">
-    <classes>
-      <class name="vtiger.products.CreateProductTest">
-        <methods>
-          <include name="login"/>
-          <include name="setUp"/>
-          <include name="reportConfig"/>
-          <include name="reportBackup"/>
-          <include name="runProductTest"/>
-          <include name="logout"/>
-          <include name="teardown"/>
-        </methods>
-      </class> <!-- vtiger.products.CreateProductTest -->
-    </classes>
-  </test> <!-- Test3(failed) -->
 </suite> <!-- Failed suite [Suite] -->

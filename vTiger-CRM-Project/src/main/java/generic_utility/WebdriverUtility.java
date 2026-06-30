@@ -21,7 +21,6 @@ public class WebdriverUtility {
 		this.driver = driver;
 		this.act = new Actions(driver);
 		this.wait = new WebDriverWait(driver, Duration.ofSeconds(15));
-
 	}
 
 	public void maximizeWindow() {
